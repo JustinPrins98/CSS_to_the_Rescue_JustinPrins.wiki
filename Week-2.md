@@ -1,0 +1,27 @@
+# Week 2
+## HTML
+![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/0d9e6c63-5c35-4539-b082-6a2f7c866538)
+### Fieldset
+Als eerst ging ik aan de slag met mijn html en keek ik welke elementen ik moest gebruiken om een control panel te maken. 
+Eerst had ik een form gemaakt met verschillende sections met daarin buttons. Lars vertelde mij dat ik in een form ook het element fieldset kan gebruiken, dit heb ik dan ook gedaan.
+Het maken van de HTML was vrij simpel omdat het niet erg veel was.
+
+
+## CSS
+![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/26b71031-1bfd-4d0a-ab61-fbbd811b01cb)
+
+### Costum properties
+Toen ik aan mijn CSS begon wilde ik eerst weer even uitpuzzelen hoe costum properties ook alweer werkte, want ik had het al een tijdje niet gebruikt. Ik snapte binnen 5 minuten weer hoe het werkte en zo heb ik verschillende costum properties toegevoegd. 
+### Grid
+Een andere uitdaging was het werken met grid, dit vond ik nog wel moeilijk en hierbij liep ik nog wel vast maar met behulp van Nils zijn grid uitleg is het allemaal duidelijker geworden waardoor een ik een grid makkelijk heb kunnen toepassen in mijn layout.
+
+### Filters icon 
+[Afbeelding filters]
+Om de kleur van zwarte icoontjes te veranderen heb ik filters gebruikt. Om de exacte kleur te gebruiken heb ik een filter color generator van codepen gebruitk. Ook heb ik bovenaan een filter blur op een icoon gezet om een leuk verdwijnend effect te krijgen wanneer je over de filter heen hovert. 
+
+### :before :after
+[Afbeelding before & after]
+Ik heb een before en after gebruikt in de styling van mijn noodknop. De twee cirkels zijn een :before en :after die ik heb ik gebruikt voor de styling. Om de before & after niet achter het gehele element te krijgen heb ik Z-index gebruikt en een position relative op de parent. Uiteraard heb ik het content:"" aangezet om de :before en :after zichtbaar te maken.
+
+
+
