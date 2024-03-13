@@ -10,18 +10,23 @@ Het maken van de HTML was vrij simpel omdat het niet erg veel was.
 ## CSS
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/26b71031-1bfd-4d0a-ab61-fbbd811b01cb)
 
+[Afbeelding :root]
 ### Costum properties
-Toen ik aan mijn CSS begon wilde ik eerst weer even uitpuzzelen hoe costum properties ook alweer werkte, want ik had het al een tijdje niet gebruikt. Ik snapte binnen 5 minuten weer hoe het werkte en zo heb ik verschillende costum properties toegevoegd. 
+Toen ik aan mijn CSS begon wilde ik eerst weer even uitpuzzelen hoe costum properties ook alweer werkte, want ik had het al een tijdje niet gebruikt. Ik snapte binnen 5 minuten weer hoe het werkte en zo heb ik verschillende costum properties toegevoegd. Deze variabelen heb ik op meerdere plekken hergebruikt en uiteindelijk kan ik dit gebruiken voor bijvoorbeeld een dark mode.
+
 ### Grid
 Een andere uitdaging was het werken met grid, dit vond ik nog wel moeilijk en hierbij liep ik nog wel vast maar met behulp van Nils zijn grid uitleg is het allemaal duidelijker geworden waardoor een ik een grid makkelijk heb kunnen toepassen in mijn layout.
 
 ### Filters icon 
 [Afbeelding filters]
-Om de kleur van zwarte icoontjes te veranderen heb ik filters gebruikt. Om de exacte kleur te gebruiken heb ik een filter color generator van codepen gebruitk. Ook heb ik bovenaan een filter blur op een icoon gezet om een leuk verdwijnend effect te krijgen wanneer je over de filter heen hovert. 
+Om de kleur van zwarte icoontjes te veranderen heb ik filters gebruikt. Om de exacte kleur te gebruiken heb ik een filter color generator van codepen gebruikt. Ook heb ik bovenaan een filter blur op een icoon gezet om een leuk verdwijnend effect te krijgen wanneer je over de filter heen hovert. 
 
 ### :before :after
 [Afbeelding before & after]
-Ik heb een before en after gebruikt in de styling van mijn noodknop. De twee cirkels zijn een :before en :after die ik heb ik gebruikt voor de styling. Om de before & after niet achter het gehele element te krijgen heb ik Z-index gebruikt en een position relative op de parent. Uiteraard heb ik het content:"" aangezet om de :before en :after zichtbaar te maken.
+Ik heb een before en after gebruikt in de styling van mijn noodknop. De cirkels zijn een :before en :after die ik heb ik gebruikt voor de styling. Om de before & after niet achter het gehele element te krijgen heb ik Z-index gebruikt en een position relative op de parent. Uiteraard heb ik het content:"" aangezet om de :before en :after zichtbaar te maken.
+
+### Wat heb ik geleerd?
+Ik heb deze week leren werken met grid en ik weet nu hoe grid collumns/ rows en fractions werken. Ik weet nu hoe ik dingen moet plaatsen binnen een grid. Ook weet ik waarvoor je filter kunt gebruiken in CSS en hoe je hiermee de kleur van iconen makkelijk kunt veranderen. Als laatst heb ik kennis gemaakt met het :before en :after pseudo element waar je altijd content"" bij moet zetten in CSS. Deze elementen komen erg van pas met de styling. Naast dit weet ik nu ook hoe ik de :before en :after makkelijk kan plaatsen met een position absolute en een position relative op de parent.
 
 
 
