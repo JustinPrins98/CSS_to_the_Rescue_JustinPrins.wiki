@@ -10,10 +10,11 @@ Tijdens een les van Sanne heb ik geleerd over Display-P3 en okHSL. Op de active 
 ## Hover Active states
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/34f03226-6166-4cc8-ae45-6e32c2901667)
 
-Ik heb deze week ook aan al mijn buttons hover en active states toegepast. Ik heb veel met box-shadows gewerkt om een klein beetje diepte te creëren. 
+Ik heb deze week ook aan al mijn buttons hover en active states toegepast. Ik heb veel met box-shadows gewerkt om een klein beetje diepte te creëren.
+Voor de laatste button laat ik de button met 45 graden draaien wanneer ik erop klik. 
 
 ## 3D-animatie
-Sanne heeft mij geholpen een 3d animatie te maken waarbij de cijfers net als een slot machine naar beneden tellen.
+Sanne heeft mij geholpen een 3d animatie te maken waarbij de cijfers net als een slot machine naar beneden tellen. Ik heb de animatie toegepast in mijn eigen code. Vervolgens heb ik het een beetje passend gemaakt zodat het bij mijn site past.
 
 # Wat heb ik geleerd?
 Deze week heb ik geleerd nieuwe kleuren modes toe te passen, diepte creëren met box shadows en  3d animaties toe te passen.
