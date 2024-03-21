@@ -8,7 +8,7 @@ Deze week begon ik met nesting in mijn CSS code. Ik heb nesting bij al mijn :bef
 
 Ik heb @layer gebruikt om mijn CSS duidelijker te organiseren, want ik mijn CSS werd voor mijzelf onoverzichtelijk. De @layers heb ik verdeeld in base, components en utilties. In de base heb ik de hoofdelementen zoals de body, h1, h2, p enzovoort gezet. In componenten heb ik CSS geschreven waarbij "componenten" zoals buttons of panels enzovoort worden aangemaakt. In utilities heb ik animaties, @media, :has() en selectors die display non moeten hebben neergezet, eigenijk het stuk css dat op het eerste gezicht niet meteen zichtbaar is.
 
-##has()
+## :has()
 
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/6c5edfa3-44c6-40a6-84fd-06ce6e90dcf7)
 
