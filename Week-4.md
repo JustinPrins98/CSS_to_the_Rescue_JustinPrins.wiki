@@ -17,6 +17,7 @@ Ik vind het zonde dat ik de Has() selector pas op het einde van dit vak ging geb
 ## Responsive maken
 
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/ff653d68-434b-4df7-8f68-6075762cd604)
+
 Aan het einde heb ik mijn site beter gemaakt voor groot scherm. Doormiddel van @media met een max-width. Roel me hier mee geholpen toen ik vast liep.
 
 ## Wat heb ik deze week geleerd.
