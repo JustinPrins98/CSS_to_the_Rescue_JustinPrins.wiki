@@ -5,7 +5,6 @@
 ## Switch button
 Ik had wat problemen met de :active state van mijn noodknop button. De button versprong achter de :before en :after nadat ik het een rotate van 45deg gaf. Ik heb dit opgelost door knop op de after te zetten en de normale button ( die achter de :after staat gewoon rond te maken ) gewoon rond te maken. Hierdoor versprong de switch niet meer naar de achtergrond wanneer de knop of :active stond.
 
-[Afbeelding Display-P3
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/b3ece248-c266-4f9e-8b49-b1d31adba766)
 ![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/56e82876-7f9d-4b45-89ce-7828a4858aa8)
 
@@ -23,5 +22,5 @@ Voor de laatste button laat ik de button met 45 graden draaien wanneer ik erop k
 Sanne heeft mij geholpen een 3d animatie te maken waarbij de cijfers net als een slot machine naar beneden tellen. Ik heb de animatie toegepast in mijn eigen code. Vervolgens heb ik het een beetje passend gemaakt zodat het bij mijn site past. Ook de teller heb ik geprobeerd een beetje diepte te geven, dit heb ik gedaan doormiddel van linear-gradients.
 
 # Wat heb ik geleerd?
-Deze week heb ik geleerd nieuwe kleuren modes toe te passen, diepte creëren met box shadows en  3d animaties toe te passen.
+Deze week heb ik geleerd over okHSL en Display-P3 dit zijn kleurenmodus die een breder kleurenspectrum hebben. Deze kleuren worden mooi weergeven op de wat nieuwere beeldschermen. Daarnaast heb ik deze week veel meer met box shadows gewerkt om diepte te creëren, waardoor sommige buttons meer 3d lijken. Uiteindelijk heeft Sanne een 3d animatie voor mij gemaakt, deze animatie heeft hij uitgelegd waardoor ik er iets meer van begrijp. Ik denk zelf dat ik de animatie zelf niet uit mijn hoofd zou kunnen maken, maar dat ik door deze uitleg wel wat makkelijkere 3d animaties kan maken. De 3d animatie probeerde ik toe te passen in mijn code maar dit gaf mij wel een aantal problemen want veel selectors overlapte elkaar. Uiteindelijk heb ik de hele bovenkant van mijn site opnieuw gecodeerd, omdat mijn originele code een rommeltje was geworden.
 
