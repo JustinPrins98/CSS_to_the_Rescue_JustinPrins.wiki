@@ -20,5 +20,11 @@ Ik vind het zonde dat ik de Has() selector pas op het einde van dit vak ging geb
 
 Aan het einde heb ik mijn site beter gemaakt voor groot scherm. Doormiddel van @media met een max-width. Roel me hier mee geholpen toen ik vast liep.
 
+## titel
+![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/177eb461-7097-4dc1-bb03-e47318c553f6)
+![image](https://github.com/JustinPrins98/CSS_to_the_Rescue_JustinPrins/assets/118190801/e64b3a8a-691c-4139-9c75-8b6daabb40ec)
+
+Uiteindelijk wilde ik nog een tekst maken die was ingegraveerd in het metaal. Samen met Roel keek ik op google en verschillende codepens naar manieren hoe je dit makkelijk zou kunnen doen. Uiteindelijk hadden Roel en ik wat gevonden alleen was dit niet echt mooi wanneer je de achtergrond een andere kleur gaf. Roel heeft me vervolgens verteld wat ik zou kunnen doen om een beetje een ingegraveerd effect te krijgen en zo heb ik dit uiteindelijk toegepast om mijn h2 die op boven de 3d animatie staat.
+
 ## Wat heb ik deze week geleerd.
 Deze week heb ik geleerd mijn code een beetje te ordenen en op te schonen door @layer en nesting. Beide dingen vind ik erg handig daarom gebruik ik ze nu ook voor mijn CSS in het vak browser tech. Want het geeft mij gewoon meer overzicht. :has() is misschien wel het handigste wat ik geleerd heb, ook gebruik ik dit nu ook voor het vak browser tech. Aan het begin dacht ik dat :has() lastig was om te gebruiken dus heb ik het toepassen van :has() uitgesteld, maar achteraf blijkt het best makkelijk te zijn en had ik het eerder mogen toepassen. Aan het einde heb ik mijn site responsive gemaakt voor groot scherm omdat ik voor het eerst mobile first ben begonnen in mijn code.
